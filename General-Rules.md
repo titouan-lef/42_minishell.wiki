@@ -1,5 +1,4 @@
-# General Rules
-## Coding
+# Coding
 - Every feature must have his header associated that is include in the main header `minishel.h`.
 - Use a static function whenever is possible (must not appered in the header).
 - All functions in the header should be organized like the files.
@@ -22,7 +21,7 @@ type function_name(args){}
 - Use the `unit test library` for your unit tests.
 
 
-## Project Managment
+# Project Managment
 - Respect the [Git Organisation](#git-organisation)
 - Merge on the `main` branch as soon as a feature is done
 - Commit title must be formated like `KEY_WORD: commit title` with the followings key_words:
@@ -35,8 +34,8 @@ type function_name(args){}
 git commit -m 'KEY_WORD: commit title' -m 'commit description'
 ```
 
-## Git Organisation
-### Work in your branch
+# Git Organisation
+## Work in your branch
 See all branches (and what is the current branch)
 ```bash 
 git branch
@@ -49,7 +48,7 @@ Switch to a branch
 ```bash
 git checkout <branch_name>
 ```
-### Update your branch with current `main`
+## Update your branch with current `main`
 1. Switch to your branch (if you are on another) and push to ensure your branch is up-to-date before merging
 ```bash
 git checkout <branch_name>
@@ -65,7 +64,7 @@ git pull
 git checkout <branch_name>
 git merge main
 ```
-### Push Workflow
+## Push Workflow
 1. [Update your branch with current main](#update-your-branch-with-current-main)
 
 2. Fix conflicts (if any), commit, and push the resolution
